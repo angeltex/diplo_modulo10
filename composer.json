@@ -1,0 +1,19 @@
+{
+    "name": "angeltex/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Angeltex\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "angeltex",
+            "email": "angel.070594@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
